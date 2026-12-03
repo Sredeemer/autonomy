@@ -1,0 +1,23 @@
+# Local secrets & environments
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Local agent / tool metadata & third-party licenses
+.agents/
+.licenses/
+skills-lock.json
+
+# Personal presentation decks, reference theses, guideline photos, and compiled binaries
+Redeemer_Salami Okekale _ Thesis Presentation Slide_.pdf
+thesis/Corrected Thesis*
+thesis/JUDAH*
+thesis/WhatsApp*
+thesis/output/
+thesis/THESIS_MASTERPLAN.md
+experiments/results/dissertation_defense_master_guide.md

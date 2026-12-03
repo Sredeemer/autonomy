@@ -1,0 +1,9 @@
+! Unambiguous inter-domain C-alpha restraints (VH-VL lock & PfRH5 gap lock)
+assign (segid B and resi 22 and name CA) (segid B and resi 147 and name CA) 30.346 0.00 0.00
+assign (segid B and resi 36 and name CA) (segid B and resi 159 and name CA) 17.102 0.00 0.00
+assign (segid B and resi 92 and name CA) (segid B and resi 212 and name CA) 19.544 0.00 0.00
+assign (segid B and resi 22 and name CA) (segid B and resi 212 and name CA) 23.890 0.00 0.00
+assign (segid B and resi 36 and name CA) (segid B and resi 147 and name CA) 22.376 0.00 0.00
+assign (segid A and resi 180 and name CA) (segid A and resi 350 and name CA) 30.984 0.00 0.00
+assign (segid A and resi 220 and name CA) (segid A and resi 450 and name CA) 41.057 0.00 0.00
+assign (segid A and resi 195 and name CA) (segid A and resi 335 and name CA) 16.504 0.00 0.00

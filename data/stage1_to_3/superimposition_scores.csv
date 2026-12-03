@@ -1,0 +1,13 @@
+Score_Rank,Rank,Candidate_ID,CDRH3,CDRH3_Length,Perplexity,Framework_RMSD_A,pRMSD_Fv_A,pRMSD_CDRH3_A,DeltaG_kcal_mol,Kd_M,BSA_A2,Complex_PDB
+1,4,PfRH5_Lead_Ab_004,EGSSGWYHYYPYGMDV,16,2.4927,0.4740,,,-16.3380,0.0000,936.9300,data/generated/complexes/Rank04_PfRH5_Lead_Ab_004_complex.pdb
+2,6,PfRH5_Lead_Ab_040,WHSSSSYYYGMDV,13,2.6247,0.4582,,,-15.8830,0.0000,715.3700,data/generated/complexes/Rank06_PfRH5_Lead_Ab_040_complex.pdb
+3,10,PfRH5_Lead_Ab_006,DRREATAYYYPYGMDV,16,2.8918,0.4755,,,-15.5220,0.0000,894.2800,data/generated/complexes/Rank10_PfRH5_Lead_Ab_006_complex.pdb
+4,5,PfRH5_Lead_Ab_033,NYYGSGYYRYGMDV,14,2.5429,0.4752,,,-13.4720,0.0000,720.6800,data/generated/complexes/Rank05_PfRH5_Lead_Ab_033_complex.pdb
+5,3,PfRH5_Lead_Ab_034,EGYSSSSYGMDV,12,2.2859,0.4467,,,-12.4000,0.0000,641.7600,data/generated/complexes/Rank03_PfRH5_Lead_Ab_034_complex.pdb
+6,2,PfRH5_Lead_Ab_012,GPSIAAAGYYDTYGMDV,17,2.2535,0.4717,,,-12.1710,0.0000,796.7200,data/generated/complexes/Rank02_PfRH5_Lead_Ab_012_complex.pdb
+7,12,PfRH5_Lead_Ab_048,VPQLPYRYGMDV,12,2.9724,0.4539,,,-11.5470,0.0000,671.8600,data/generated/complexes/Rank12_PfRH5_Lead_Ab_048_complex.pdb
+8,7,PfRH5_Lead_Ab_023,DQLDWLYYYGYGMDV,15,2.6327,0.4760,,,-11.1050,0.0000,788.9900,data/generated/complexes/Rank07_PfRH5_Lead_Ab_023_complex.pdb
+9,1,PfRH5_Lead_Ab_007,DRRGYGMDV,9,1.8169,0.4880,,,-10.7720,0.0000,608.0900,data/generated/complexes/Rank01_PfRH5_Lead_Ab_007_complex.pdb
+10,11,PfRH5_Lead_Ab_025,FTAGTGYYYGMDV,13,2.9040,0.4668,,,-10.7640,0.0000,617.0600,data/generated/complexes/Rank11_PfRH5_Lead_Ab_025_complex.pdb
+11,8,PfRH5_Lead_Ab_017,LSSGWPYYNYGMDV,14,2.6479,0.4834,,,-9.8890,0.0000,669.0300,data/generated/complexes/Rank08_PfRH5_Lead_Ab_017_complex.pdb
+12,9,PfRH5_Lead_Ab_016,DSGPFGMDV,9,2.6550,0.4836,,,-9.4420,0.0000,511.7100,data/generated/complexes/Rank09_PfRH5_Lead_Ab_016_complex.pdb
