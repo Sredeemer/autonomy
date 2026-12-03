@@ -924,38 +924,38 @@ def build_title_page(doc: Document) -> None:
         style_run(p.add_run(text), size=size, bold=bold)
         return p
 
-    add_centered("UNIVERSITY OF GHANA", size=15, bold=True, space_before=6, space_after=4)
-    add_centered("COLLEGE OF BASIC AND APPLIED SCIENCES", size=14, bold=True, space_before=0, space_after=4)
-    add_centered("DEPARTMENT OF BIOCHEMISTRY, CELL AND MOLECULAR BIOLOGY", size=13, bold=True, space_before=0, space_after=18)
-
     if UG_LOGO.exists():
         p_logo = doc.add_paragraph()
         p_logo.alignment = WD_ALIGN_PARAGRAPH.CENTER
-        p_logo.paragraph_format.space_before = Pt(4)
-        p_logo.paragraph_format.space_after = Pt(22)
+        p_logo.paragraph_format.space_before = Pt(0)
+        p_logo.paragraph_format.space_after = Pt(10)
         p_logo.paragraph_format.line_spacing = 1.0
-        p_logo.add_run().add_picture(str(UG_LOGO), width=Inches(1.30))
+        p_logo.add_run().add_picture(str(UG_LOGO), width=Inches(1.05))
+
+    add_centered("UNIVERSITY OF GHANA", size=15, bold=True, space_before=0, space_after=4)
+    add_centered("COLLEGE OF BASIC AND APPLIED SCIENCES", size=14, bold=True, space_before=0, space_after=4)
+    add_centered("DEPARTMENT OF BIOCHEMISTRY, CELL AND MOLECULAR BIOLOGY", size=13, bold=True, space_before=0, space_after=36)
 
     add_centered(
         "MACHINE LEARNING–GUIDED ANTIBODY SEQUENCE DESIGN TARGETING THE PFRH5 SUBUNIT OF THE MALARIA PCRCR COMPLEX",
         size=14,
         bold=True,
-        space_before=4,
-        space_after=36,
+        space_before=6,
+        space_after=40,
         ls=1.6,
     )
-    add_centered("BY", size=12, bold=True, space_before=0, space_after=16)
+    add_centered("BY", size=12, bold=True, space_before=0, space_after=18)
     add_centered("REDEEMER SALAMI OKEKALE", size=13, bold=True, space_before=0, space_after=4)
-    add_centered("(22495746)", size=12, bold=True, space_before=0, space_after=38)
+    add_centered("(22495746)", size=12, bold=True, space_before=0, space_after=44)
     add_centered(
         "THIS DISSERTATION IS SUBMITTED TO THE UNIVERSITY OF GHANA, LEGON IN PARTIAL FULFILLMENT OF THE REQUIREMENT FOR THE AWARD OF MASTER OF SCIENCE DEGREE IN BIOINFORMATICS",
         size=12,
         bold=False,
         space_before=6,
-        space_after=40,
+        space_after=46,
         ls=1.6,
     )
-    add_centered("DECEMBER, 2026", size=12, bold=True, space_before=12, space_after=0)
+    add_centered("DECEMBER, 2026", size=12, bold=True, space_before=14, space_after=0)
 
 
 def collect_toc_items() -> List[Tuple[int, str, str]]:
@@ -1641,7 +1641,7 @@ def build_standalone_abstract() -> None:
         p_logo.paragraph_format.space_before = Pt(0)
         p_logo.paragraph_format.space_after = Pt(6)
         p_logo.paragraph_format.line_spacing = 1.0
-        p_logo.add_run().add_picture(str(UG_LOGO), width=Inches(0.85))
+        p_logo.add_run().add_picture(str(UG_LOGO), width=Inches(0.75))
 
     meta_lines = [
         ("TITLE: ", "Machine Learning–Guided Antibody Sequence Design Targeting the PfRH5 Subunit of the Malaria PCRCR Complex"),
