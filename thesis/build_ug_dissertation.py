@@ -47,6 +47,7 @@ OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 MAIN_DOCX = OUTPUT_DIR / "Redeemer_Salami_Okekale_22495746_MSc_Dissertation.docx"
 ABSTRACT_DOCX = OUTPUT_DIR / "Redeemer_Salami_Okekale_22495746_Abstract_SoftCopy.docx"
+UG_LOGO = ROOT.parent / "University_of_Ghana.png"
 SOFFICE = "/Applications/LibreOffice.app/Contents/MacOS/soffice"
 
 WIDE_TABLE_MIN_COLS = 10
@@ -923,28 +924,38 @@ def build_title_page(doc: Document) -> None:
         style_run(p.add_run(text), size=size, bold=bold)
         return p
 
-    add_centered("COLLEGE OF BASIC AND APPLIED SCIENCES", size=14, bold=True, space_before=18, space_after=4)
-    add_centered("DEPARTMENT OF BIOCHEMISTRY, CELL AND MOLECULAR BIOLOGY", size=13, bold=True, space_before=0, space_after=60)
+    add_centered("UNIVERSITY OF GHANA", size=15, bold=True, space_before=6, space_after=4)
+    add_centered("COLLEGE OF BASIC AND APPLIED SCIENCES", size=14, bold=True, space_before=0, space_after=4)
+    add_centered("DEPARTMENT OF BIOCHEMISTRY, CELL AND MOLECULAR BIOLOGY", size=13, bold=True, space_before=0, space_after=18)
+
+    if UG_LOGO.exists():
+        p_logo = doc.add_paragraph()
+        p_logo.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        p_logo.paragraph_format.space_before = Pt(4)
+        p_logo.paragraph_format.space_after = Pt(22)
+        p_logo.paragraph_format.line_spacing = 1.0
+        p_logo.add_run().add_picture(str(UG_LOGO), width=Inches(1.30))
+
     add_centered(
         "MACHINE LEARNING–GUIDED ANTIBODY SEQUENCE DESIGN TARGETING THE PFRH5 SUBUNIT OF THE MALARIA PCRCR COMPLEX",
         size=14,
         bold=True,
-        space_before=12,
-        space_after=54,
-        ls=1.8,
+        space_before=4,
+        space_after=36,
+        ls=1.6,
     )
-    add_centered("BY", size=12, bold=True, space_before=0, space_after=24)
+    add_centered("BY", size=12, bold=True, space_before=0, space_after=16)
     add_centered("REDEEMER SALAMI OKEKALE", size=13, bold=True, space_before=0, space_after=4)
-    add_centered("(22495746)", size=12, bold=True, space_before=0, space_after=64)
+    add_centered("(22495746)", size=12, bold=True, space_before=0, space_after=38)
     add_centered(
         "THIS DISSERTATION IS SUBMITTED TO THE UNIVERSITY OF GHANA, LEGON IN PARTIAL FULFILLMENT OF THE REQUIREMENT FOR THE AWARD OF MASTER OF SCIENCE DEGREE IN BIOINFORMATICS",
         size=12,
         bold=False,
-        space_before=12,
-        space_after=64,
-        ls=1.8,
+        space_before=6,
+        space_after=40,
+        ls=1.6,
     )
-    add_centered("DECEMBER, 2026", size=12, bold=True, space_before=24, space_after=0)
+    add_centered("DECEMBER, 2026", size=12, bold=True, space_before=12, space_after=0)
 
 
 def collect_toc_items() -> List[Tuple[int, str, str]]:
@@ -1624,6 +1635,14 @@ def build_standalone_abstract() -> None:
     add_centered_page_number_footer(sec, suppress=False)
     set_page_number_format(sec, fmt="decimal", start=1)
 
+    if UG_LOGO.exists():
+        p_logo = doc.add_paragraph()
+        p_logo.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        p_logo.paragraph_format.space_before = Pt(0)
+        p_logo.paragraph_format.space_after = Pt(6)
+        p_logo.paragraph_format.line_spacing = 1.0
+        p_logo.add_run().add_picture(str(UG_LOGO), width=Inches(0.85))
+
     meta_lines = [
         ("TITLE: ", "Machine Learning–Guided Antibody Sequence Design Targeting the PfRH5 Subunit of the Malaria PCRCR Complex"),
         ("CANDIDATE: ", "Redeemer Salami Okekale (22495746)"),
@@ -1632,17 +1651,17 @@ def build_standalone_abstract() -> None:
     for lbl, val in meta_lines:
         p = doc.add_paragraph()
         p.alignment = WD_ALIGN_PARAGRAPH.LEFT
-        p.paragraph_format.line_spacing = 1.5
+        p.paragraph_format.line_spacing = 1.35
         p.paragraph_format.space_before = Pt(0)
-        p.paragraph_format.space_after = Pt(4)
+        p.paragraph_format.space_after = Pt(2)
         style_run(p.add_run(lbl), size=12, bold=True)
         style_run(p.add_run(val), size=12, bold=False)
 
     p_hdr = doc.add_paragraph()
     p_hdr.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p_hdr.paragraph_format.space_before = Pt(14)
-    p_hdr.paragraph_format.space_after = Pt(12)
-    p_hdr.paragraph_format.line_spacing = 1.5
+    p_hdr.paragraph_format.space_before = Pt(8)
+    p_hdr.paragraph_format.space_after = Pt(8)
+    p_hdr.paragraph_format.line_spacing = 1.2
     style_run(p_hdr.add_run("ABSTRACT"), size=14, bold=True)
 
     for para_txt in [b.strip() for b in abs_body.split("\n\n") if b.strip()]:
